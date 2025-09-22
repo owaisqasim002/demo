@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+       <div data-aos="fade-left"></div>
+        <style>
+            body{
+                margin: 0;
+                font-family: Arial, Helvetica, sans-serif;
+                border: #f5f5f5;
+                color: #333;
+            }
+            .contaner{
+                display: flex;
+                min-height: 100vh;
+            }
+            .sidebar{
+                width: 30%;
+                height: 50%;
+                background-color: #222;
+                color: #fff;
+                padding: 30px;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                animation: slideinleft 1.5s ease-out;
+            }
+            .sidebar img{
+                width: 120px;
+                height: 120px;
+                border-radius: 50%;
+                margin-bottom: 20px;
+                border: 3px solid#fff;
+            }
+            .sidebar h2{
+                margin: 10px 0 5px;
+                font-size: 24px;
+            }
+            .sidebar p{
+                margin: 5px 0 20px;
+                font-size: 16px;
+                opacity: 0.9;
+            }
+            .main{
+                width: 70%;
+                padding: 40px;
+                animation: fadlein 2s ease-in;
+            }
+            h3{
+                color: #0056b3;
+                margin-top: 40px;
+            }
+            ul{
+               padding-left: 20px;
+            }
+            /* animation */
+            @keyframes slideinleft{
+                from{transform: translateX(-100%);}
+                 to{transform: translateX(0);}
+            }
+             @keyframes fadein{
+                from{opacity: 0;}
+                 to{opacity: 1;}
+            }
+        </style>
+          </div>
+           <div data-aos="fade-left">
+            <div class="contaner">
+                <!-- <sidebar> -->
+<div class="sidebar">
+    <img src="https://img.freepik.com/premium-photo/photo-indian-handsome-man-wears-winter-wear-woolen-sweater_1002229-6228.jpg" alt="">
+<h2>Your Name</h2>
+<p><a href="Softwear Engeneer">Softwear Engeneer</a></p>
+
+<h3>CONTAIT</h3>
+<p>+123456789</p>
+<p>example@gmail.com</p>
+<p>#road,city/state-0011</p>
+
+
+<h3>SKILL</h3>
+<ul>
+    <ul>
+        <li>
+            SQL Detabase Managment
+        </li>
+        <li>
+            Linux/Unix Comind Line
+        </li>
+        <li>
+            C++
+        </li>
+         <li>
+            Java
+        </li>
+    </ul>
+</ul>
+
+<h3>LANGUAGES</h3>
+<ul>
+    <ul>
+        <li>
+           English-proficient
+        </li>
+        <li>
+           Urdu-proficient
+        </li>
+    </ul>
+</ul>
+
+<h3>HOBBIES</h3>
+<ul>
+    <ul>
+        <li>
+         Writting
+        </li>
+        <li>
+           Criket
+        </li>
+        <li>
+            Music
+        </li>
+    </ul>
+</ul>
+
+</div>
+
+<div data-aos="fade-right">
+    <div class="main">
+        <div data-aos="zoom-in"><h2>Profile</h2></div>
+
+<p>
+     I am a software engineer with experience in a variety of programming
+      languages and a track record of delivering high-quality code. Skilled in
+      problem-solving with a strong background in computer science, I enjoy
+      collaborating with others.
+</p>
+<h2>Work Expirence</h2>
+<div data-aos="zoom-out-left"><h3> Softwear Engeneer Developer (Jun 2022 Dec 2023)</h3></div>
+
+<ul>
+      <li>Developed and maintained software using Java, Python, and C++</li>
+      <li>Led cross-functional teams to deliver successful software projects</li>
+      <li>Optimized application performance and scalability</li>
+</ul>
+<div data-aos="flip-left"
+     data-aos-easing="ease-out-cubic"
+     data-aos-duration="2000">
+     <h3>Web Developer Aug 2025 DEc 2025</h3>
+</div>
+
+<ul>
+        <li>Developed and maintained web apps using HTML, CSS, JavaScript, PHP</li>
+      <li>Worked with cross-functional teams to gather requirements and design UIs</li>
+</ul>
+<div data-aos="fade-up"
+     data-aos-duration="3000">
+     <h2>Educationss</h2>
+</div>
+
+<ul>
+    <li><strong>Masters in Software Engineering</strong>, Jan 2019 – Dec 2020 – XYZ University</li>
+      <li><strong>Bachelor in Computer Science</strong>, Jan 2015 – Dec 2018 – XYZ University</li>
+</ul>
+    </div>
+</div>
+
+            </div>
+           </div>
+</head>
+<body>
+
+
+
+</body>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</html>
+
